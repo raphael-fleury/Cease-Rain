@@ -10,7 +10,8 @@ public class Options : MonoBehaviour
     GameObject origin;
 
     [Header("Video")]
-    [SerializeField] bool fullscreen;
+    bool fullscreen;
+    [SerializeField] Toggle fullscreenToggle;
 
     [Space(10)]
     [SerializeField] Dropdown resolution;
@@ -45,7 +46,7 @@ public class Options : MonoBehaviour
     {        
         List<string> options = new List<string>();
 
-        Vector2 res = new Vector2(Screen.currentResolution.width, Screen.currentResolution.height);
+        Vector2 res = new Vector2(Screen.width, Screen.height);
         int actual = 0;
         
         for (int i = 0; i < Screen.resolutions.Length; i++)
@@ -58,12 +59,15 @@ public class Options : MonoBehaviour
 
         resolution.ClearOptions();
         resolution.AddOptions(options);
-        resolution.value = actual;
+        resolution.SetValueWithoutNotify(actual);
         resolution.RefreshShownValue();
     }
 
     public void Resolution(int index)
     {
+        if (index < 0 || index >= Screen.resolutions.Length)
+            return;
+
         Resolution resolution = Screen.resolutions[index];
         PlayerPrefs.SetInt("Resolution", index);
         PlayerPrefs.Save();       
@@ -71,6 +75,12 @@ public class Options : MonoBehaviour
         onResolutionChange?.Invoke(resolution);
     }
     #endregion
+
+    public void Fullscreen(bool value)
+    {
+        fullscreen = value;
+        Screen.fullScreen = value;
+    }
 
     #region Graphics
     public void LoadGraphics()
@@ -136,6 +146,8 @@ public class Options : MonoBehaviour
     #region Private Methods
     void OnEnable()
     {
+        fullscreen = Screen.fullScreen;
+        fullscreenToggle.SetIsOnWithoutNotify(fullscreen);
         LoadResolutions();
         LoadGraphics();
 
