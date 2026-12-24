@@ -11,6 +11,7 @@ public class Marjory : MonoBehaviour, IMarjory
     MarjoryMovement _movement;  
 
     [SerializeField, Range(0, 100)] float _toxicity;
+    [SerializeField, Min(0f)] float _particleToxicity = 0.2f;
 
     [Header("References")]
     [SerializeField] GameObject interactionIcon;
@@ -99,7 +100,7 @@ public class Marjory : MonoBehaviour, IMarjory
     }
 
     void OnParticleCollision(GameObject other) =>
-        toxicity += 0.2f;
+        toxicity += _particleToxicity;
 
     void OnTriggerEnter2D(Collider2D collider)
     {

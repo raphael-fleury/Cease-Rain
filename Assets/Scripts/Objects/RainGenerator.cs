@@ -8,6 +8,7 @@ public class RainGenerator : MonoBehaviour
 
     [Range(0,1)]
     [SerializeField] float _rainIntensity;
+    [SerializeField, Min(0f)] float emissionMultiplier = 1f;
 
     //[Space(10)] 
     [SerializeField] [Range(0,1)] float minIntensity;
@@ -41,7 +42,7 @@ public class RainGenerator : MonoBehaviour
             audioSource.volume = value;
 
             var emission = particles.emission;
-            emission.rateOverTime = value * 1000;
+            emission.rateOverTime = value * 1000 * emissionMultiplier;
         }       
     }
     #endregion
