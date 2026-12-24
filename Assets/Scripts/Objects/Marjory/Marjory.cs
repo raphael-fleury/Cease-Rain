@@ -89,6 +89,7 @@ public class Marjory : MonoBehaviour, IMarjory
         _jump = GetComponent<SingleJump>();
         _movement = GetComponent<MarjoryMovement>();
         _shooting = GetComponent<MarjoryShooting>();
+        controllable = _controllable;
     }
 
     void FixedUpdate()

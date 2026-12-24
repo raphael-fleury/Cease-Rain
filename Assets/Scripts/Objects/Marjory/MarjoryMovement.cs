@@ -58,6 +58,12 @@ public class MarjoryMovement : Movement
         Invoke("Blink", Random.Range(.8f, 1.6f));
         face.SetTrigger("blink");
     }
+
+    void UpdateGunAnimation(int value)
+    {
+        mechArm.SetInteger("gun", value);
+        normalArm.SetInteger("gun", value);
+    }
     #endregion
 
     #region Unity Methods
@@ -68,11 +74,9 @@ public class MarjoryMovement : Movement
         feet = GetComponent<Feet>();
         jump = GetComponent<IJump>();
 
-        GetComponent<MarjoryShooting>().OnGunChangeEvent += (int value) =>
-        {
-            mechArm.SetInteger("gun", value);
-            normalArm.SetInteger("gun", value);
-        };
+        MarjoryShooting shooting = GetComponent<MarjoryShooting>();
+        shooting.OnGunChangeEvent += UpdateGunAnimation;
+        UpdateGunAnimation(shooting.currentGunIndex);
 
         Invoke("Blink", 1f);
     }
