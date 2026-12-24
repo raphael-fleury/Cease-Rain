@@ -42,7 +42,9 @@ ScriptedImporter:
     cubemapConvolution: 0
     seamlessCubemap: 0
     alphaIsTransparency: 1
+    spriteTessellationMethod: 0
     spriteTessellationDetail: -1
+    spriteGeometrySubdivision: 0
     textureType: 8
     textureShape: 1
     singleChannelComponent: 0
@@ -70,12 +72,13 @@ ScriptedImporter:
     compressionQualitySet: 0
     textureFormatSet: 0
     applyGammaDecoding: 0
-  spriteImportData:
+  singleSpriteImportData:
   - name: 
     originalName: 
     pivot: {x: 0, y: 0}
     alignment: 0
     border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
     rect:
       serializedVersion: 2
       x: 0
@@ -92,13 +95,14 @@ ScriptedImporter:
     tessellationDetail: 0
     uvTransform: {x: 0, y: 0}
     spritePosition: {x: 0, y: 0}
-  mosaicSpriteImportData: []
-  rigSpriteImportData:
+  multiSpriteImportData: []
+  layeredSpriteImportData:
   - name: Elvisnator_13
     originalName: 
     pivot: {x: 0.5, y: 0.5}
     alignment: 0
     border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
     rect:
       serializedVersion: 2
       x: 4
@@ -120,6 +124,7 @@ ScriptedImporter:
     pivot: {x: 0.5, y: 0.5}
     alignment: 0
     border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
     rect:
       serializedVersion: 2
       x: 4
@@ -141,6 +146,7 @@ ScriptedImporter:
     pivot: {x: 0.5, y: 0.5}
     alignment: 0
     border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
     rect:
       serializedVersion: 2
       x: 4
@@ -162,6 +168,7 @@ ScriptedImporter:
     pivot: {x: 0.5, y: 0.5}
     alignment: 0
     border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
     rect:
       serializedVersion: 2
       x: 4
@@ -183,6 +190,7 @@ ScriptedImporter:
     pivot: {x: 0.5, y: 0.5}
     alignment: 0
     border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
     rect:
       serializedVersion: 2
       x: 4
@@ -204,6 +212,7 @@ ScriptedImporter:
     pivot: {x: 0.5, y: 0.5}
     alignment: 0
     border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
     rect:
       serializedVersion: 2
       x: 4
@@ -225,6 +234,7 @@ ScriptedImporter:
     pivot: {x: 0.5, y: 0.5}
     alignment: 0
     border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
     rect:
       serializedVersion: 2
       x: 712
@@ -246,6 +256,7 @@ ScriptedImporter:
     pivot: {x: 0.5, y: 0.5}
     alignment: 0
     border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
     rect:
       serializedVersion: 2
       x: 4
@@ -267,6 +278,7 @@ ScriptedImporter:
     pivot: {x: 0.5, y: 0.5}
     alignment: 0
     border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
     rect:
       serializedVersion: 2
       x: 4
@@ -288,6 +300,7 @@ ScriptedImporter:
     pivot: {x: 0.5, y: 0.5}
     alignment: 0
     border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
     rect:
       serializedVersion: 2
       x: 4
@@ -309,6 +322,7 @@ ScriptedImporter:
     pivot: {x: 0.5, y: 0.5}
     alignment: 0
     border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
     rect:
       serializedVersion: 2
       x: 4
@@ -330,6 +344,7 @@ ScriptedImporter:
     pivot: {x: 0.5, y: 0.5}
     alignment: 0
     border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
     rect:
       serializedVersion: 2
       x: 4
@@ -351,6 +366,7 @@ ScriptedImporter:
     pivot: {x: 0.5, y: 0.5}
     alignment: 0
     border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
     rect:
       serializedVersion: 2
       x: 4
@@ -372,6 +388,7 @@ ScriptedImporter:
     pivot: {x: 0.5, y: 0.5}
     alignment: 0
     border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
     rect:
       serializedVersion: 2
       x: 4
@@ -388,15 +405,348 @@ ScriptedImporter:
     tessellationDetail: 0
     uvTransform: {x: 4, y: 2965}
     spritePosition: {x: 0, y: 7}
-  characterData:
+  spriteImportData:
+  - name: 
+    originalName: 
+    pivot: {x: 0, y: 0}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 0
+      y: 0
+      width: 0
+      height: 0
+    spriteID: 
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 0, y: 0}
+    spritePosition: {x: 0, y: 0}
+  rigSpriteImportData:
+  - name: Elvisnator_13
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 4
+      y: 900
+      width: 700
+      height: 288
+    spriteID: d35e38627f14b6a4ca001bc28344a8fd
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 4, y: 900}
+    spritePosition: {x: 0, y: 6}
+  - name: Elvisnator_12
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 4
+      y: 4
+      width: 700
+      height: 294
+    spriteID: d2f9d93c54c4f404ea4dfb3bd1976291
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 4, y: 4}
+    spritePosition: {x: 0, y: 0}
+  - name: Elvisnator_11
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 4
+      y: 306
+      width: 700
+      height: 289
+    spriteID: 15f26cffbef9d2f42831845c58fda154
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 4, y: 306}
+    spritePosition: {x: 0, y: 5}
+  - name: Elvisnator_10
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 4
+      y: 2377
+      width: 700
+      height: 286
+    spriteID: d7a9ac03ecc67f44296665d7a3654b4a
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 4, y: 2377}
+    spritePosition: {x: 0, y: 8}
+  - name: Elvisnator_09
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 4
+      y: 1492
+      width: 700
+      height: 287
+    spriteID: be02f0dc2a64d4441887b4e4e4547f27
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 4, y: 1492}
+    spritePosition: {x: 0, y: 7}
+  - name: Elvisnator_08
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 4
+      y: 2671
+      width: 700
+      height: 286
+    spriteID: 8f53b4102debbfe4daf0b8433dc2addd
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 4, y: 2671}
+    spritePosition: {x: 0, y: 7}
+  - name: Elvisnator_07
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 712
+      y: 4
+      width: 700
+      height: 283
+    spriteID: 4f2155d2131178345a843778608410da
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 712, y: 4}
+    spritePosition: {x: 0, y: 8}
+  - name: Elvisnator_06
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 4
+      y: 3258
+      width: 700
+      height: 284
+    spriteID: 304fa71de011edc4897574ba317f98a2
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 4, y: 3258}
+    spritePosition: {x: 0, y: 9}
+  - name: Elvisnator_05
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 4
+      y: 3550
+      width: 700
+      height: 284
+    spriteID: 0d363d849fd70694eae019edaac85ee8
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 4, y: 3550}
+    spritePosition: {x: 0, y: 7}
+  - name: Elvisnator_04
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 4
+      y: 1787
+      width: 700
+      height: 287
+    spriteID: 71e9bcf20f439fc46afac0eaed76d395
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 4, y: 1787}
+    spritePosition: {x: 0, y: 4}
+  - name: Elvisnator_03
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 4
+      y: 603
+      width: 700
+      height: 289
+    spriteID: 5ce2f40a744a83e42a136956e49ee04f
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 4, y: 603}
+    spritePosition: {x: 0, y: 5}
+  - name: Elvisnator_02
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 4
+      y: 2082
+      width: 700
+      height: 287
+    spriteID: 5786bda69c413db48a2bcee0ecc67e01
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 4, y: 2082}
+    spritePosition: {x: 0, y: 7}
+  - name: Elvisnator_01
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 4
+      y: 1196
+      width: 700
+      height: 288
+    spriteID: 6373735df21c9f54e80dfd4601c76158
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 4, y: 1196}
+    spritePosition: {x: 0, y: 6}
+  - name: Elvisnator_00
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 4
+      y: 2965
+      width: 700
+      height: 285
+    spriteID: 570a72a765e0570429a898c8430f689f
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 4, y: 2965}
+    spritePosition: {x: 0, y: 7}
+  sharedRigSpriteImportData: []
+  mosaicSpriteImportData: []
+  sharedRigCharacterData:
     bones: []
     parts: []
     dimension: {x: 0, y: 0}
     characterGroups: []
     pivot: {x: 0, y: 0}
     boneReadOnly: 0
-  sharedRigSpriteImportData: []
-  sharedRigCharacterData:
+  characterData:
     bones: []
     parts: []
     dimension: {x: 0, y: 0}
@@ -413,13 +763,165 @@ ScriptedImporter:
   generatePhysicsShape: 0
   paperDollMode: 0
   keepDupilcateSpriteName: 0
-  skeletonAssetReferenceID: 
+  generateTileAssets: 0
+  tilePaletteCellLayout: 0
+  tilePaletteHexagonLayout: 0
+  tilePaletteCellSize: {x: 1, y: 1, z: 0}
+  tilePaletteCellSizing: 0
+  transparencySortMode: 0
+  transparencySortAxis: {x: 0, y: 0, z: 1}
+  tileTemplate: {instanceID: 0}
   padding: 4
   spriteSizeExpand: 0
+  skeletonAssetReferenceID: 
+  pipeline: {instanceID: 0}
+  pipelineVersion: 
   spriteCategoryList:
     categories: []
   spritePackingTag: 
   resliceFromLayer: 0
+  pSDLayerImportSetting: []
+  psdLayers:
+  - name: Elvisnator_13
+    spriteName: Elvisnator_13
+    isGroup: 0
+    parentIndex: -1
+    spriteID: d35e38627f14b6a4ca001bc28344a8fd
+    layerID: 16
+    mosaicPosition: {x: 4, y: 900}
+    flatten: 0
+    isImported: 1
+    isVisible: 1
+  - name: Elvisnator_12
+    spriteName: Elvisnator_12
+    isGroup: 0
+    parentIndex: -1
+    spriteID: d2f9d93c54c4f404ea4dfb3bd1976291
+    layerID: 15
+    mosaicPosition: {x: 4, y: 4}
+    flatten: 0
+    isImported: 1
+    isVisible: 1
+  - name: Elvisnator_11
+    spriteName: Elvisnator_11
+    isGroup: 0
+    parentIndex: -1
+    spriteID: 15f26cffbef9d2f42831845c58fda154
+    layerID: 14
+    mosaicPosition: {x: 4, y: 306}
+    flatten: 0
+    isImported: 1
+    isVisible: 1
+  - name: Elvisnator_10
+    spriteName: Elvisnator_10
+    isGroup: 0
+    parentIndex: -1
+    spriteID: d7a9ac03ecc67f44296665d7a3654b4a
+    layerID: 13
+    mosaicPosition: {x: 4, y: 2377}
+    flatten: 0
+    isImported: 1
+    isVisible: 1
+  - name: Elvisnator_09
+    spriteName: Elvisnator_09
+    isGroup: 0
+    parentIndex: -1
+    spriteID: be02f0dc2a64d4441887b4e4e4547f27
+    layerID: 12
+    mosaicPosition: {x: 4, y: 1492}
+    flatten: 0
+    isImported: 1
+    isVisible: 1
+  - name: Elvisnator_08
+    spriteName: Elvisnator_08
+    isGroup: 0
+    parentIndex: -1
+    spriteID: 8f53b4102debbfe4daf0b8433dc2addd
+    layerID: 11
+    mosaicPosition: {x: 4, y: 2671}
+    flatten: 0
+    isImported: 1
+    isVisible: 1
+  - name: Elvisnator_07
+    spriteName: Elvisnator_07
+    isGroup: 0
+    parentIndex: -1
+    spriteID: 4f2155d2131178345a843778608410da
+    layerID: 10
+    mosaicPosition: {x: 712, y: 4}
+    flatten: 0
+    isImported: 1
+    isVisible: 1
+  - name: Elvisnator_06
+    spriteName: Elvisnator_06
+    isGroup: 0
+    parentIndex: -1
+    spriteID: 304fa71de011edc4897574ba317f98a2
+    layerID: 9
+    mosaicPosition: {x: 4, y: 3258}
+    flatten: 0
+    isImported: 1
+    isVisible: 1
+  - name: Elvisnator_05
+    spriteName: Elvisnator_05
+    isGroup: 0
+    parentIndex: -1
+    spriteID: 0d363d849fd70694eae019edaac85ee8
+    layerID: 8
+    mosaicPosition: {x: 4, y: 3550}
+    flatten: 0
+    isImported: 1
+    isVisible: 1
+  - name: Elvisnator_04
+    spriteName: Elvisnator_04
+    isGroup: 0
+    parentIndex: -1
+    spriteID: 71e9bcf20f439fc46afac0eaed76d395
+    layerID: 7
+    mosaicPosition: {x: 4, y: 1787}
+    flatten: 0
+    isImported: 1
+    isVisible: 1
+  - name: Elvisnator_03
+    spriteName: Elvisnator_03
+    isGroup: 0
+    parentIndex: -1
+    spriteID: 5ce2f40a744a83e42a136956e49ee04f
+    layerID: 6
+    mosaicPosition: {x: 4, y: 603}
+    flatten: 0
+    isImported: 1
+    isVisible: 1
+  - name: Elvisnator_02
+    spriteName: Elvisnator_02
+    isGroup: 0
+    parentIndex: -1
+    spriteID: 5786bda69c413db48a2bcee0ecc67e01
+    layerID: 5
+    mosaicPosition: {x: 4, y: 2082}
+    flatten: 0
+    isImported: 1
+    isVisible: 1
+  - name: Elvisnator_01
+    spriteName: Elvisnator_01
+    isGroup: 0
+    parentIndex: -1
+    spriteID: 6373735df21c9f54e80dfd4601c76158
+    layerID: 4
+    mosaicPosition: {x: 4, y: 1196}
+    flatten: 0
+    isImported: 1
+    isVisible: 1
+  - name: Elvisnator_00
+    spriteName: Elvisnator_00
+    isGroup: 0
+    parentIndex: -1
+    spriteID: 570a72a765e0570429a898c8430f689f
+    layerID: 2
+    mosaicPosition: {x: 4, y: 2965}
+    flatten: 0
+    isImported: 1
+    isVisible: 1
   mosaicPSDLayers: []
   rigPSDLayers:
   - name: Elvisnator_13
@@ -563,7 +1065,6 @@ ScriptedImporter:
     isImported: 1
     isVisible: 1
   sharedRigPSDLayers: []
-  pSDLayerImportSetting: []
   importFileNodeState: 1
   platformSettingsDirtyTick: 0
   spriteSizeExpandChanged: 0
