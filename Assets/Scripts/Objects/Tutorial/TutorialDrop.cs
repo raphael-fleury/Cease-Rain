@@ -6,7 +6,7 @@ public class TutorialDrop : MonoBehaviour
 
     void Start()
     {
-        GetComponent<Rigidbody2D>().velocity = Vector2.zero;
+        GetComponent<Rigidbody2D>().linearVelocity = Vector2.zero;
         initialHeight = transform.position.y;
     }
 

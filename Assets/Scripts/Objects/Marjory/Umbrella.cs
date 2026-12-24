@@ -8,6 +8,8 @@ public class Umbrella : MonoBehaviour
     [SerializeField] [Range(0,1)] float speedMultiplier;
     [SerializeField] float height;
 
+    public void SetTarget(Transform target) => marjory = target;
+
     void FixedUpdate()
     {
         if (!marjory) { return; }
@@ -16,7 +18,7 @@ public class Umbrella : MonoBehaviour
         Vector2 destination = marjory.position + Vector3.up * height;
 
         float x = Mathf.Abs(marjory.gameObject.GetComponent<Movement>().walkSpeed);
-        float y = Mathf.Abs(marjory.gameObject.GetComponent<Rigidbody2D>().velocity.y);
+        float y = Mathf.Abs(marjory.gameObject.GetComponent<Rigidbody2D>().linearVelocity.y);
 
         Vector2 speed = new Vector2(x, y);
 
