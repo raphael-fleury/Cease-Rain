@@ -62,7 +62,7 @@ public class Steam : InteractionArea
             GetComponent<Animator>().SetTrigger("Open");
             player.interactionIconActive = false;
             player.drying = true;
-            player.GetComponent<Rigidbody2D>().velocity = Vector2.zero;
+            player.GetComponent<Rigidbody2D>().linearVelocity = Vector2.zero;
         }
 
         if (active)

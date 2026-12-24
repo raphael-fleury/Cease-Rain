@@ -68,6 +68,7 @@ public class Marjory : MonoBehaviour, IMarjory
         set
         {
             _movement.face.SetBool("eyesClosed", value);
+            _movement.canFlip = !value;
             controllable = !value;
         }
     }

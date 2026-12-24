@@ -14,7 +14,7 @@ public class ShotWordshooter : Shot
     #region Methods
     public override void Destroy()
     {
-        float direction = Mathf.Sign(GetComponent<Rigidbody2D>().velocity.x);
+        float direction = Mathf.Sign(GetComponent<Rigidbody2D>().linearVelocity.x);
         for(int i = 0; i < letters.quantity; i++)
         {
             ShootLetter(direction, letters.quantity == 1 ? 0 : (float)i / (letters.quantity - 1) - .5f);
@@ -27,7 +27,7 @@ public class ShotWordshooter : Shot
     {
         //Debug.Log(x + " " + y + " " + (y + (body.velocity.y > 0 ? yOffset : 0)));
         GameObject shot = Instantiate(letters.prefab, transform.position, Quaternion.identity);
-        shot.GetComponent<Rigidbody2D>().AddForce(new Vector2(x, y + (body.velocity.y > 0 ? yOffset : 0)) * letters.speed * 100);
+        shot.GetComponent<Rigidbody2D>().AddForce(new Vector2(x, y + (body.linearVelocity.y > 0 ? yOffset : 0)) * letters.speed * 100);
     }
     #endregion
 

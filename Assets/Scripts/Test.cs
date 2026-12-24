@@ -17,7 +17,7 @@ public class Test : MonoBehaviour
 
     private void FixedUpdate()
     {
-        GetComponent<Rigidbody2D>().velocity = Vector2.right * speed;
+        GetComponent<Rigidbody2D>().linearVelocity = Vector2.right * speed;
         OnMoveEvent?.Invoke(transform.position - initalPos);
     }
 

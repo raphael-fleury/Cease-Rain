@@ -28,10 +28,10 @@ public class Shot : AutoDestroy
     #region Methods
     protected virtual void Awake() => body = GetComponent<Rigidbody2D>();
 
-    protected virtual void Rotate() => transform.right = body.velocity;
+    protected virtual void Rotate() => transform.right = body.linearVelocity;
 
     protected virtual void Flip() =>
-        transform.SetLocalScaleX(Mathf.Sign(body.velocity.x) * transform.localScale.x);
+        transform.SetLocalScaleX(Mathf.Sign(body.linearVelocity.x) * transform.localScale.x);
     
     protected virtual void Update()
     {

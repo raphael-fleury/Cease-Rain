@@ -112,13 +112,13 @@ public static class ExtensionMethods
 
     #region RigidBody2D
     public static void SetVelocity(this Rigidbody2D body, float x, float y) =>
-        body.velocity = new Vector2(x, y);
+        body.linearVelocity = new Vector2(x, y);
 
     public static void SetVelocityX(this Rigidbody2D body, float x) =>
-        body.velocity = new Vector2(x, body.velocity.y);
+        body.linearVelocity = new Vector2(x, body.linearVelocity.y);
 
     public static void SetVelocityY(this Rigidbody2D body, float y) =>
-        body.velocity = new Vector2(body.velocity.x, y);
+        body.linearVelocity = new Vector2(body.linearVelocity.x, y);
     #endregion
 
     #region Camera

@@ -28,21 +28,21 @@ public class MarjoryMovement : Movement
     protected override void Move()
     {
         base.Move();
-        body.velocity *= new Vector2(Mathf.Abs(axisX), 1f);          
+        body.linearVelocity *= new Vector2(Mathf.Abs(axisX), 1f);          
     }
 
     void UpdateAnimations()
     {
         if (!feet.onFloor)
         {
-            if (body.velocity.y < 0)
+            if (body.linearVelocity.y < 0)
                 movement = CurrentMovement.Falling;
-            else if (body.velocity.y > 0)
+            else if (body.linearVelocity.y > 0)
                 movement = CurrentMovement.Jumping;
         }
         else
         {
-            if (body.velocity.x == 0)
+            if (body.linearVelocity.x == 0)
                 movement = CurrentMovement.Idle;
             else if (knockback > 0)
                 movement = CurrentMovement.Knockbacked;

@@ -22,7 +22,7 @@ public class SingleJump : Jump
         movement.OnMoveEvent += delegate
         {
             if (!feet.onFloor)
-                body.velocity *= new Vector2(modifier, 1f);           
+                body.linearVelocity *= new Vector2(modifier, 1f);           
         };
     }
 }

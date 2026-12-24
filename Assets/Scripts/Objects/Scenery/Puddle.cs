@@ -10,8 +10,8 @@ public class Puddle : MonoBehaviour
         Rigidbody2D body = collision.gameObject.GetComponent<Rigidbody2D>();
         if (body)
         {
-            if (collision.gameObject.GetComponent<Rigidbody2D>().velocity.x != 0)
-                particles.ForEach(p => p.Emit((int)Mathf.Round(Mathf.Abs(body.velocity.x))));
+            if (collision.gameObject.GetComponent<Rigidbody2D>().linearVelocity.x != 0)
+                particles.ForEach(p => p.Emit((int)Mathf.Round(Mathf.Abs(body.linearVelocity.x))));
         }
         
     }
